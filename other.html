@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Other Items - Ryan's Marketplace</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <a class="back" href="index.html">&larr; Back</a>
+    <h1>Other Items</h1>
+    <p><span id="item-count">0</span> items available</p>
+  </header>
+  <main class="grid">
+    
+      <div class="item-card">
+        <img src="assets/o1.png" alt="Other Items item" loading="lazy" />
+        <div class="info">
+          <h3>Fabric Markers</h3>
+          <p>$12</p>
+          <p>Brand new unopened</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="assets/o2.png" alt="Other Items item" loading="lazy" />
+        <div class="info">
+          <h3>Holi Powder</h3>
+          <p>$2/pack</p>
+          <p>Colors: blue, green, red, orange, pink, purple, yellow</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="assets/placeholder.svg" alt="Other Items item" loading="lazy" />
+        <div class="info">
+          <h3>More items coming soon...</h3>
+          <p>$0</p>
+        </div>
+      </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 Ryan's Marketplace</p>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const total = document.querySelectorAll('.item-card').length;
+      document.getElementById('item-count').textContent = total;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Legos - Ryan's Marketplace</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <a class="back" href="index.html">&larr; Back</a>
+    <h1>Legos</h1>
+    <p><span id="item-count">0</span> items available</p>
+  </header>
+  <main class="grid">
+    
+      <div class="item-card">
+        <img src="assets/l1.png" alt="Legos item" loading="lazy" />
+        <div class="info">
+          <h3>LEGO Botanicals Orchid</h3>
+          <p>$50</p>
+          <p>Artificial, Fake Indoor Flowers Building Set for Home, Kitchen, Desk Decoration - 10311</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="assets/l2.png" alt="Legos item" loading="lazy" />
+        <div class="info">
+          <h3>LEGO Botanicals Mini Orchid</h3>
+          <p>$30</p>
+          <p>Artificial, Fake Orchid for Home Decor, Indoor Plant Decorations for Table, Desk, Office - 10343</p>
+        </div>
+      </div>
+      <div class="item-card">
+        <img src="assets/l3.png" alt="Legos item" loading="lazy" />
+        <div class="info">
+          <h3>LEGO Botanicals Plum Blossom</h3>
+          <p>$30</p>
+          <p>Artificial Flower for Dinner Table Centerpiece, Living Room Home Decor - 10369</p>
+        </div>
+      </div>
+
+  </main>
+  <footer>
+    <p>&copy; 2025 Ryan's Marketplace</p>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const total = document.querySelectorAll('.item-card').length;
+      document.getElementById('item-count').textContent = total;
+    });
+  </script>
+</body>
+</html>
